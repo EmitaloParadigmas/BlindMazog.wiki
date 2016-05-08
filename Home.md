@@ -1,4 +1,4 @@
-![Blind Mazog](http://i.imgur.com/ikUVjsP.png)
+![Blind Mazog](http://i.imgur.com/MBrmo5w.png?)
 
 > [O que é o jogo](Jogo)
 

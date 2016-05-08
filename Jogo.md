@@ -26,4 +26,4 @@ Funcionalidades do jogo:
 
 #### Funcionalidades básicas
 * Criar um cenário: Deve ser permitida a criação de um labirinto para o jogo. 
-* Mostrar os caminhos possíveis: A cada jogada deve ser apresentado apenas os possíveis caminhos para o jogador.
+* Mostrar os caminhos possíveis: A cada jogada devem ser apresentados apenas os possíveis caminhos para o jogador.

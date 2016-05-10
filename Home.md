@@ -2,6 +2,6 @@
 
 > [O que é o jogo](Jogo)
 
-> [Base de dados criada](Base de Dados)
+> [Base de Dados (Fatos)](Base de Dados (Fatos))
 
 > [Relato sobre o paradigma](Relato)

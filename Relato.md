@@ -1,4 +1,4 @@
-## O paradigma lógio
+## O paradigma lógico
 
 
 O paradigma lógico é mais simples de ser entendido e possui uma sintaxe bastante fácil também. Contudo, é bastante poderoso, podendo criar diversas estruturas valendo-se apenas dos recursos da linguagem. Foi possível perceber que o paradigma tem grande aplicabilidade.
